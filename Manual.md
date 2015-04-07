@@ -30,4 +30,5 @@ Open Blender
 
 Open the User Preferences panel `Ctrl+Alt+U`, select tab Addons, click Install from file. 
 
-
+**?Please note: the BioBlender manual, in pdf form, can be downloaded from this page: http://www.scivis.it/wp-content/uploads/2015/04/BB2partialManual.pdf
+It is a WIP: please add your comments/requests here, thanks!**
